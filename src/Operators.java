@@ -18,7 +18,7 @@ void main() {
     // Given the below variable `rotPerSec`, calculate the corresponding
     // amount of rotations per hour and store it in a variable `rotPerHour`.
     // Then, print the value of `rotPerHour`.
-    int rotPerSec = 5;
+    //int rotPerSec = 5;
 
 
     // Create an integer variable `quotient1`, and assign to it the value
@@ -34,24 +34,24 @@ void main() {
     // Convert `rawEncoderDegrees` to its corresponding degree amount on a scale
     // from 0 to 360, using an arithmetic operator, and store this value in a
     // variable `normalizedAngle`. Then print the value of `normalizedAngle`.
-    int rawEncoderDegrees = 560;
+    //int rawEncoderDegrees = 560;
 
 
     // Using only the increment operator, add 1 to the `timer` variable below.
     // Then print the value of `timer`.
-    int timer = 1000;
+    //int timer = 1000;
 
 
     // Using only the decrement operator, subtract 1 from the `secondsLeftInMatch`
     // variable below. Then print the value of `secondsLeftInMatch`.
-    int secondsLeftInMatch = 85;
+    //int secondsLeftInMatch = 85;
 
 
     // Print the sum, difference, product, and quotient of the two variables
     // `num1` and `num2`. Especially take note of how the quotient is printed,
     // recalling the earlier explanation about how Java handles division of integers.
-    int num1 = 15;
-    int num2 = 2;
+    //int num1 = 15;
+    //int num2 = 2;
 
 
     // Create a variable `avg` of type `double`, and assign to it the average
@@ -60,5 +60,44 @@ void main() {
     // In programming, we refer to such removal of decimal parts as
     // "truncation", and it often results in a loss of information if handled
     // incorrectly.
+
+
+    int first=5;
+    int second=4;
+    System.out.println(second);
+    int result;
+    result = ((1*6)-(7+8));
+System.out.println(result);
+
+int rotPerSec = 5;
+rotPerSec = ((rotPerSec*60)*60);
+System.out.println(rotPerSec);
+
+double quotient1 = (5/3);
+System.out.println(quotient1);
+
+double quotient2 = (5.0/3);
+System.out.println(quotient2);
+
+int rawEncoderDegrees = 560;
+System.out.println(rawEncoderDegrees-360);
+
+int timer = 1000;
+timer += 1;
+System.out.println(timer);
+
+int secondsLeftInMatch = 85;
+secondsLeftInMatch -=1;
+System.out.println(secondsLeftInMatch);
+
+    int num1 = 15;
+    int num2 = 2;
+System.out.println(num1 - num2);
+System.out.println(num1 + num2);
+System.out.println(num1 * num2);
+System.out.println(num1 / num2);
+
+double avg = (2+5+4)/3.0;
+System.out.println(avg);
 
 }

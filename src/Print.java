@@ -37,7 +37,6 @@ void main() {
     // (it prints 360.0 with a decimal part, instead of just 360, since the
     // variable uses a data type with decimal parts).
 
-}
 System.out.println("helloworld");
 System.out.println("The robot knows where it is at all times.");
 System.out.println("It knows this because it knows where it isn't.");
@@ -45,10 +44,6 @@ double pi=3.142857;
 int g=10;
 var mode="autonomous";
 System.out.println(pi+g+mode);
-double degrees=360
-
-    //a^2 + b^2 = C^2
-double a=5; // a side value
-double b=12; // b side value
-var c=0;
-System.out.println("c="+" "+Math.sqrt((a*a)+(b*b)))
+double degrees=360.;
+System.out.println(degrees);
+}
