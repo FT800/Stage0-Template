@@ -54,4 +54,24 @@ void main() {
     // `false`.
     //boolean intakeDisabled = false;
 
+int shooterVelocity;
+boolean shooterEnabled = false;
+
+if (shooterEnabled = false) {
+shooterVelocity = 0;
+} else {
+shooterVelocity = 1;
+}
+    
+int statusCode = 1;
+
+if (statusCode == 0) {
+    System.out.println("Success!");
+} else if (statusCode != 1 ) {
+    System.out.println("User exited code.");
+} else {
+    System.out.println( "There was an error.");
+}
+
+
 }
